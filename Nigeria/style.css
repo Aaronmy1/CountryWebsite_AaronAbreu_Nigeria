@@ -17,11 +17,11 @@ a{
   text-decoration:none;
 }
 nav a:hover{
-    border-bottom:2px rgb(9, 255, 0);
+    border-bottom:2px solid rgb(24, 134, 21);
 }
 
 .banner{
-  background-color: rgb(9, 255, 0);
+  background-color: rgb(24, 134, 21);
   color: white;
 }
 
