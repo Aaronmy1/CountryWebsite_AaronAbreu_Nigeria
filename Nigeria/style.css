@@ -1,7 +1,13 @@
+.container{
+  display:flex;
+}
+
+
 nav{
   padding:5px
 }
 nav a{
+  flex:1;
   color:black;
   margin:0 10px 0 10px;
   display:inline-block;
@@ -21,6 +27,7 @@ nav a:hover{
 }
 
 .banner{
+  font-size:xx-large;
   background-color: rgb(24, 134, 21);
   color: white;
 }
@@ -28,5 +35,5 @@ nav a:hover{
 
 .main{
   font-size: larger;
-  color:blue;
+  color:rgb(24, 134, 21);
 }
