@@ -1,11 +1,19 @@
+*{
+  font-family:Arial;
+}
+
+body{
+  background-color:whitesmoke;
+}
+
 .container{
   display:flex;
 }
 
-
 nav{
-  padding:5px
+  padding:5px;
 }
+
 nav a{
   flex:1;
   color:black;
@@ -13,27 +21,55 @@ nav a{
   display:inline-block;
   width:20%;
   text-align:center;
-}
-
-*{
-  font-family:"Arial";
-}
-
-a{
   text-decoration:none;
 }
+
 nav a:hover{
-    border-bottom:2px solid rgb(24, 134, 21);
+  border-bottom:2px solid rgb(24, 134, 21);
 }
 
 .banner{
-  font-size:xx-large;
-  background-color: rgb(24, 134, 21);
-  color: white;
+  font-size:30pt;
+  background-color:rgb(24, 134, 21);
+  color:white;
+  text-align:center;
+  padding:20px;
 }
 
+.banner img{
+  height:300px;
+  width:600px;
+}
 
 .main{
-  font-size: larger;
+  font-size:20pt;
   color:rgb(24, 134, 21);
+  text-align:center;
+  padding:20px;
+}
+
+.card{
+  flex:1;
+  flex-direction:column;
+  border:solid 1px black;
+  text-align:center;
+  padding:10px;
+  margin:10px;
+}
+
+.card img{
+  height:150px;
+  width:200px;
+}
+
+.card a{
+  color:black;
+  font-size:20pt;
+  text-decoration:none;
+}
+
+#footer p{
+  flex:1;
+  text-align:center;
+  padding:10px;
 }
